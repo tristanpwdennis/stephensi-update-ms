@@ -1,0 +1,25 @@
+[workspace]
+authors = ["tristanpwdennis <tristanpwdennis@gmail.com>"]
+channels = ["conda-forge"]
+name = "stephensi-ud-ms"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+tsinfer = ">=0.5.1,<0.6"
+msprime = ">=1.4.4,<2"
+tskit = ">=1.0.3,<2"
+numpy = ">=2.0.2,<2.1"
+scipy = ">=1.18.1,<2"
+cartopy = ">=0.25.0,<0.26"
+pandas = "==2.2.2"
+seaborn = ">=0.13.2,<0.14"
+matplotlib = ">=3.11.2,<4"
+ipykernel = ">=7.3.0,<8"
+
+[pypi-dependencies]
+tsdate = ">=0.2.7, <0.3"
+malariagen-data = "==15.9.0"
+sgkit = ">=0.10.0, <0.11"
