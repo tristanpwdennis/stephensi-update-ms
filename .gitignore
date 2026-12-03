@@ -1,4 +1,5 @@
 # pixi environments
 .pixi/*
 !.pixi/config.toml
-data/*
+# this is for data above 20MB
+data/bulky_data 
