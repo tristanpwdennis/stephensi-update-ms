@@ -1,0 +1,2 @@
+sample_id,n_het_all_regions,n_called_all_regions,n_het_outside_ROH_all_regions,n_called_outside_ROH_all_regions,Ho_all_regions,Ho_outside_ROH_all_regions,froh_all_regions
+VMF00316-0001,2177965,134818206,2174185,118985750,0.016154828525162247,0.01827265029635902,0.1219874062927827
