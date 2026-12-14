@@ -1,0 +1,435 @@
+{
+    "metadata": {
+        ".zattrs": {},
+        ".zgroup": {
+            "zarr_format": 2
+        },
+        "cds_length/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i8",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "cds_length/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        },
+        "contig/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "|O",
+            "fill_value": null,
+            "filters": [
+                {
+                    "id": "vlen-utf8"
+                }
+            ],
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "contig/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        },
+        "end/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i8",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "end/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        },
+        "gene_id/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "|O",
+            "fill_value": null,
+            "filters": [
+                {
+                    "id": "vlen-utf8"
+                }
+            ],
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "gene_id/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        },
+        "n_called/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_called/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_het_lof/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_het_lof/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_het_missense/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_het_missense/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_het_syn/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_het_syn/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_hom_lof/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_hom_lof/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_hom_missense/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_hom_missense/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_hom_syn/.zarray": {
+            "chunks": [
+                66,
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951,
+                639
+            ],
+            "zarr_format": 2
+        },
+        "n_hom_syn/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes",
+                "samples"
+            ]
+        },
+        "n_sites/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "n_sites/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        },
+        "sample_id/.zarray": {
+            "chunks": [
+                639
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|O",
+            "fill_value": null,
+            "filters": [
+                {
+                    "id": "vlen-utf8"
+                }
+            ],
+            "order": "C",
+            "shape": [
+                639
+            ],
+            "zarr_format": 2
+        },
+        "sample_id/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "samples"
+            ]
+        },
+        "start/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "<i8",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "start/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        },
+        "transcript_id/.zarray": {
+            "chunks": [
+                131
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dimension_separator": ".",
+            "dtype": "|O",
+            "fill_value": null,
+            "filters": [
+                {
+                    "id": "vlen-utf8"
+                }
+            ],
+            "order": "C",
+            "shape": [
+                11951
+            ],
+            "zarr_format": 2
+        },
+        "transcript_id/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "genes"
+            ]
+        }
+    },
+    "zarr_consolidated_format": 1
+}
